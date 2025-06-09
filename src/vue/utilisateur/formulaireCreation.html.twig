@@ -74,7 +74,7 @@
                             </div>
                         </div>
                         <div class="buttons is-centered">
-                            <button class="button has-background-black is-size-4">
+                            <button id="boutonEnvoiCompte" class="button has-background-black is-size-4">
                                 <span class="icon is-left"><ion-icon name="person-add"></ion-icon></span>
                                 <span>S'inscrire</span>
                             </button>
@@ -84,4 +84,8 @@
             </div>
         </div>
     </div>
+{% endblock %}
+{% block scripts %}
+    <script src="{{ asset('../ressources/js/script-await.js') }}" defer="defer"></script>
+    <script src="{{ asset('../ressources/js/script-base.js') }}" defer="defer"></script>
 {% endblock %}
