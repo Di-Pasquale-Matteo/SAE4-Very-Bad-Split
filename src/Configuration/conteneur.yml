@@ -77,6 +77,12 @@ services:
                 '@App\VeryBadSplit\Service\UtilisateurService',
                 '@App\VeryBadSplit\Service\EmailService']
 
+  App\VeryBadSplit\Controleur\ControleurUtilisateurAPI:
+    class: App\VeryBadSplit\Controleur\ControleurUtilisateurAPI
+    arguments: ['@service_container',
+                '@App\VeryBadSplit\Service\UtilisateurService',
+                '@App\VeryBadSplit\Service\EmailService']
+
   #Twig
   Twig\Loader\FilesystemLoader:
     class: Twig\Loader\FilesystemLoader
